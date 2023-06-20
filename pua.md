@@ -47,4 +47,5 @@ PUA 的技巧如下
 
 這樣的話，PUA 的第一階段就成功了，美女已經上鉤 ...
 
-[Facebook](https://www.facebook.com/ccckmit/posts/pfbid02wVbs7N7YhAv1yBb9aFY2P1cyAsKyK4XnxiDfWpU7vvT2WLoZVrkYmk1eD1smoCVel)
+* [Dcard](https://www.dcard.tw/f/relationship/p/242603270)
+* [Facebook](https://www.facebook.com/ccckmit/posts/pfbid02wVbs7N7YhAv1yBb9aFY2P1cyAsKyK4XnxiDfWpU7vvT2WLoZVrkYmk1eD1smoCVel)
