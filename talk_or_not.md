@@ -24,8 +24,4 @@
 
 雖然最終他還是結婚了，但可以看出來，是在沒有甚麼選擇，無奈之下所形成的婚姻 ...
 
-
-
-
-
-
+[Facebook](https://www.facebook.com/ccckmit/posts/pfbid08H3sNVHAL5wBPTvr33KGuayQUt8Hk81fjQT4ATeAVqPwGJaovCyDCbgMaAB6DuqPl)
