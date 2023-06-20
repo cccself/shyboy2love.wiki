@@ -43,3 +43,4 @@
 
 這時女生畢竟已經與男生交往過，甚至可能被《劈腿》或《受到情傷》，心態會更務實。對《外貌+人格特質》的看法也經常會有所不同了！
 
+[Facebook](https://www.facebook.com/ccckmit/posts/pfbid02sfo8dkFHB2ojFTDtSLHjR8SFxyahVxY5eA4NFiJ1uJYVLvMqa2fK4viGHFpuhSg6l)
