@@ -2,7 +2,7 @@
 
 PUA 技巧大概是從《把妹達人》這本書出現後開始形成的一種男性社群，
 
-* [把妹達人 -- 從宅男到型男之路](https://share.readmoo.com/book/347167)
+* [把妹達人 -- 從宅男到型男之路](https://share.readmoo.com/book/347167) (The Game: Penetrating the Secret Society of Pickup Artists)
 
 PUA 的技巧如下
 
