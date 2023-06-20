@@ -8,3 +8,4 @@
 * [30歲之後的契機](after_30)
 * [別仇女](nohate_woman)
 * [別仇視整個世界](nohate_world)
+* [外向懂聊天一定比較吸引女生嗎？](talk_or_not)
