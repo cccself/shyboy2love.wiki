@@ -31,7 +31,9 @@ PUA 的技巧如下
 
 > 這位大嬸，拜託借過一下好嗎？
 
-雖然這位美女可能會給你白眼，可能會很生氣，但是：你不就成功地引起他的注意了嗎？
+雖然這位美女可能會給你白眼，可能會很生氣
+
+但是：你不就成功引起他的注意了嗎？
 
 然後，當他讓路的時候，你就若無其事地說：
 
@@ -45,9 +47,4 @@ PUA 的技巧如下
 
 這樣的話，PUA 的第一階段就成功了，美女已經上鉤 ...
 
-[]()
-
-
-
-
-
+[Facebook](https://www.facebook.com/ccckmit/posts/pfbid02wVbs7N7YhAv1yBb9aFY2P1cyAsKyK4XnxiDfWpU7vvT2WLoZVrkYmk1eD1smoCVel)
