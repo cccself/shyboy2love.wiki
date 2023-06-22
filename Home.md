@@ -11,6 +11,7 @@
 * [別仇女](nohate_woman)
 * [別仇視整個世界](nohate_world)
 * [外表的影響力](good_looking)
+* [讓外表更吸引女生](good_looking2)
 * [外向懂聊天就能交到女朋友嗎？](talk_or_not)
 * [女生真的那麼想要錢嗎？](money)
 * [錢在愛情中的角色](money2)
