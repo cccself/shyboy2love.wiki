@@ -11,6 +11,7 @@
 * [別仇女](nohate_woman)
 * [別仇視整個世界](nohate_world)
 * [外表的影響力](good_looking)
+* [長相不差，而且聊得來](notbad)
 * [讓外表更吸引女生](good_looking2)
 * [外向懂聊天就能交到女朋友嗎？](talk_or_not)
 * [男人的邪念](man_evil)
