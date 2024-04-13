@@ -12,3 +12,5 @@
 8. 如果還是很難找到對象，也不需要排除跨國婚姻仲介，但是要特別小心選擇仲介與識別婚姻對象。
 
 提醒：對於那些嘲笑男性有求偶焦慮的女性，不要理她們，她們不是適當的結婚對象
+
+* https://www.facebook.com/ccckmit/posts/pfbid0AP6Yajfjk6gQiyL1Uqj4mq7uWuvv7vdsaJBSwQXTgjZcyQknpYDgVupSf37tRcLul
