@@ -1,7 +1,9 @@
 # 內向直男該如何交女朋友呢？
 
+
 * [前言](preface)
 * [為何要寫這些](why)
+* [給未婚男性的幾個建議](for_boy)
 * [別爭辯](no_argue)
 * [年輕男生到底怎樣追求女生才不會算騷擾呢？](metoo_for_young)
 * [男生如何體會女性被騷擾的感覺？](feel_harass)
@@ -11,10 +13,17 @@
 * [別仇女](nohate_woman)
 * [別仇視整個世界](nohate_world)
 * [外表的影響力](good_looking)
+* [長相不差，而且聊得來](notbad)
+* [讓外表更吸引女生](good_looking2)
 * [外向懂聊天就能交到女朋友嗎？](talk_or_not)
+* [草食與肉食](meat_grass)
+* [男人的邪念](man_evil)
 * [女生真的那麼想要錢嗎？](money)
 * [錢在愛情中的角色](money2)
 * [第一次做愛](first_sex)
 * [關於謎片與性幻想](av_sex)
 * [女人了解男人嗎？](woman)
 * [分手不出惡言](no_hate)
+* [結婚之前](before_marriage)
+* [metoo 事件 -- 該如何道歉！](metoo)
+* [相關文章](related)
