@@ -33,3 +33,6 @@
 只想同居不想結婚，也能享有合法的性愛關係
 
 這樣就能一次解決所有的性愛問題了 ...
+
+* https://www.facebook.com/ccckmit/posts/pfbid02mX4owCoC8dpfMcGazAw4vNCpPVUqDyirgwEDMLeYgnmsrWMKFApyyHNNVqwKj4dRl
+* https://www.dcard.tw/f/sex/p/255272126
