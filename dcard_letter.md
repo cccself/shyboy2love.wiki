@@ -1,9 +1,9 @@
 # 建議DCARD進軍婚姻交友聯誼市場 -- 一封公開信
 
 -------------------------------------------------
-from: 陳鍾誠
-to: [林裕欽](https://www.facebook.com/kytu800?__cft__[0]=AZVemQN3qDr3Qd-5phwLSNdEAGwO7dl7jXUjktX8k78JDUbT9ln0FpbmwquU8Rk3lboRDxbWRSFyU54K1a2VQUeRdrJVPLz1_KOa8dCSiKyu_whEjaqtfFXo6VrAlwSaFaqu5TMSaAgXiRM6x5s4UMEYn8zHreuXigYjdobHlD1HnukukvILeLvx22xXVQYTFpxL-GsHKem1r4oWmEbJ80R-&__tn__=-]K-R) 
-cc: 方智誼, 陳書賢
+> from: 陳鍾誠
+> to: [林裕欽](https://www.facebook.com/kytu800?__cft__[0]=AZVemQN3qDr3Qd-5phwLSNdEAGwO7dl7jXUjktX8k78JDUbT9ln0FpbmwquU8Rk3lboRDxbWRSFyU54K1a2VQUeRdrJVPLz1_KOa8dCSiKyu_whEjaqtfFXo6VrAlwSaFaqu5TMSaAgXiRM6x5s4UMEYn8zHreuXigYjdobHlD1HnukukvILeLvx22xXVQYTFpxL-GsHKem1r4oWmEbJ80R-&__tn__=-]K-R) 
+> cc: 方智誼, 陳書賢
 -------------------------------------------------
 
 媒體報導，Dcard 的好物研究室停掉了
