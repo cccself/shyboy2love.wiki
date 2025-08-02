@@ -2,6 +2,7 @@
 
 * [前言](preface)
 * [為何要寫這些](why)
+* [宅男交女友的另一種方法](girlfriend2)
 * [給未婚男性的幾個建議](for_boy)
 * [從前與現在 -- 交友的演變史](ago_now)
 * [求偶焦慮](mate_worrie)
